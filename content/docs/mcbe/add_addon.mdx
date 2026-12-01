@@ -37,7 +37,7 @@ description: "为基岩版 BDS 服务端安装行为包和资源包的方法与�
 
 两种文件格式的区别如下图所示：
 
-![mcpack 与 mcaddon 文件包内容结构对比](/img/pages/mcbe/bds-input-addon-1.webp)
+![mcpack 与 mcaddon 文件包内容结构对比](/img/pages/mcbe/input_addon/input-addon-1.webp)
 
 ## 方法一：替换存档文件夹
 
@@ -61,7 +61,7 @@ description: "为基岩版 BDS 服务端安装行为包和资源包的方法与�
 [从客户端导出存档并上传至服务器的方法点这里。](/docs/mcbe/upload_worlds)   
 例：此处我上传的新存档文件夹名称为 `Fontaine`。
 
-![worlds 目录中已上传的新存档](/img/pages/mcbe/bds-input-addon-2.webp)
+![worlds 目录中已上传的新存档](/img/pages/mcbe/input_addon/input-addon-2.webp)
 
 ~~(请忽略这是个Windows窗口的事实，你把它想象成简幻欢的控制台就行了)~~
 
@@ -76,7 +76,7 @@ level-name=Bedrock level
 将其中的 `Bedrock level` 更改为你上传的存档文件夹的名字。   
 例：在上一步中我上传的存档文件夹名为 `Fontaine` ，那么我就需要把 `Bedrock level` 更改为 `Fontaine` ，如下图所示：
 
-![server.properties 中修改 level-name](/img/pages/mcbe/bds-input-addon-3.webp)
+![server.properties 中修改 level-name](/img/pages/mcbe/input_addon/input-addon-3.webp)
 
 ### 第四步
 
@@ -106,7 +106,7 @@ level-name=Bedrock level
 将行为包的 uuid 与版本号写入 `world_behavior_packs.json` 文件，再将资源包的 uuid 与版本号写入 `world_resource_packs.json` 文件。   
 格式如下图所示：
 
-![world 行为包与资源包 JSON 的 pack_id 和 version 格式](/img/pages/mcbe/bds-input-addon-4.webp)
+![world 行为包与资源包 JSON 的 pack_id 和 version 格式](/img/pages/mcbe/input_addon/input-addon-4.webp)
 
 ```json
 // 复制时请去除所有注释
@@ -127,7 +127,7 @@ level-name=Bedrock level
 <Callout type="info" title="uuid 与版本号在哪里？">
 
 在资源包/行为包的 `manifest.json` 内，如下图所示，红框内为 uuid ，绿框内为版本号：   
-![manifest.json 中的 uuid 和 version 字段](/img/pages/mcbe/bds-input-addon-5.webp)
+![manifest.json 中的 uuid 和 version 字段](/img/pages/mcbe/input_addon/input-addon-5.webp)
 
 </Callout>
 
