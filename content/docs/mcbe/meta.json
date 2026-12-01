@@ -7,6 +7,7 @@
     "index",
     "select_server",
     "server_properties",
+    "new_network_protocol",
     "upload_worlds",
     "export_worlds",
     "add_addon",

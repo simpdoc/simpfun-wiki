@@ -16,19 +16,15 @@ Vanilla 服务端与大部分 Bukkit 系服务端（Spigot 除外）的安装流
 ![PaperMC Fill 页面上按 Minecraft 版本分类的核心列表](/img/pages/mcje/server_install/vanilla/vanilla_bukkit-1.webp)
 
 <Callout type="info" title="其它服务端下载地址">
-
 Vanilla（原版）服务端：
-
 + 官方渠道（仅提供最新版本，不推荐用于安装历史版本）：[https://www.minecraft.net/zh-hans/download/server](https://www.minecraft.net/zh-hans/download/server)
 + 无极镜像（CN）：[https://www.fastmirror.net/#/download/Vanilla](https://www.fastmirror.net/#/download/Vanilla?coreVersion=release)
 
 其它 Bukkit 系服务端核心：
-
-+ Paper：无极镜像（CN）[https://www.fastmirror.net/#/download/Paper](https://www.fastmirror.net/#/download/Paper)
-+ Purpur：官方 [https://purpurmc.org/downloads](https://purpurmc.org/downloads) / 无极镜像（CN）[https://www.fastmirror.net/#/download/Purpur](https://www.fastmirror.net/#/download/Purpur)
-+ Leaves：官方 [https://leavesmc.org/downloads/all](https://leavesmc.org/downloads/all)
-+ Folia：官方 [https://papermc.io/downloads/folia](https://papermc.io/downloads/folia) / 无极镜像（CN）[https://www.fastmirror.net/#/download/Folia](https://www.fastmirror.net/#/download/Folia)
-
++ Paper：[无极镜像（CN）](https://www.fastmirror.net/#/download/Paper)
++ Purpur：[官方网站](https://purpurmc.org/downloads) / [无极镜像（CN）](https://www.fastmirror.net/#/download/Purpur)
++ Leaves：[官方网站](https://leavesmc.org/downloads/all)
++ Folia：[官方网站](https://papermc.io/downloads/folia) / [无极镜像（CN）](https://www.fastmirror.net/#/download/Folia)
 </Callout>
 
 ### 第二步：上传服务端核心
@@ -44,7 +40,6 @@ ${openjdk17} -server -Xms1024M -Xmx${maxmem}M -jar paper-1.19.2-307.jar nogui
 ```
 
 <Callout type="info" title="关于各项参数的说明">
-
 + `${openjdk17}`：用来运行服务端的 Java 程序。不同 Minecraft 版本需要不同版本的 Java，请按下表把这一项换成对应的变量：
   + 1.7.10——1.16.5：`${openjdk8}`（1.16.5 也可以用 `${openjdk11}`）
   + 1.17——1.20.4：`${openjdk17}`
@@ -56,7 +51,6 @@ ${openjdk17} -server -Xms1024M -Xmx${maxmem}M -jar paper-1.19.2-307.jar nogui
 + `-jar`：表示接下来要运行一个 jar 文件，这一项不用改。
 + `paper-1.19.2-307.jar`：要运行的服务端文件，改成你自己上传的文件名（含 `.jar` 后缀）。
 + `nogui`：不打开服务端的图形窗口。面板服没有桌面窗口，所以这一项必须保留。
-
 </Callout>
 
 调整后的启动命令应类似下图所示：
@@ -87,9 +81,7 @@ eula=false
 将其中的 `eula=false` 改为 `eula=true` 后保存。
 
 <Callout type="error" title="警告">
-
 将 eula 中的 `false` 改为 `true`，即视为你已阅读并同意 [《MINECRAFT 最终用户许可协议（EULA）》](https://www.minecraft.net/zh-hans/eula)！
-
 </Callout>
 
 返回「终端」页面，点击右上角的「启动」，等待服务端生成配置文件。出现类似以下提示后即可关闭服务端：
@@ -109,11 +101,9 @@ eula=false
 更多配置项说明请参见 [server.properties 详解](/docs/mcje/server_properties)。
 
 <Callout type="info" title="提示">
-
 Vanilla 服务端不支持加载模组（mod）或插件（plugin）。
 
 Bukkit 系服务端如需安装插件，将插件文件放入实例根目录下的 `plugins` 文件夹即可。
-
 </Callout>
 
 至此，服务端已完成基础配置，可以启动并进入游戏。
@@ -121,9 +111,7 @@ Bukkit 系服务端如需安装插件，将插件文件放入实例根目录下�
 ## Spigot 服务端（教程已过时）
 
 <Callout type="error" title="警告">
-
-本节教程已经过时，且不建议使用 Spigot 服务端，可改用 Paper 或其分支的插件服务端。
-
+本节教程已经过时，并且我们不建议使用 Spigot 服务端，可改用 Paper 或其分支的插件服务端。
 </Callout>
 
 <Accordions>
